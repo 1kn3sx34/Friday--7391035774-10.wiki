@@ -1,0 +1,2 @@
+Welcome to the Friday--7391035774-10 wiki!
+Friday--7391035774-10 is an AI built for many things, some secret. The first thing it was build for is communication however it will continuously be updated and will be improved for more things.
