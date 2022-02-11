@@ -1,0 +1,1 @@
+We use a personalized computer chip that we physically input to the unfinished robot. Do not attempt to run it.
